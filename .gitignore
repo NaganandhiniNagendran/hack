@@ -1,58 +1,39 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
+# Dependencies
+node_modules/
 venv/
-env/
-ENV/
-*.egg-info/
+.env
+
+# Build outputs
 dist/
 build/
+.out/
 
-# Node
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-dist/
-dist-ssr/
-*.local
-
-# IDE
+# IDE and editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
 
-# Environment
-.env
-.env.local
-.env.*.local
-
-# OS
-.DS_Store
+# OS generated files
 Thumbs.db
-desktop.ini
+.DS_Store
+.DS_Store?
 
-# Logs
+# Log files
 *.log
-logs/
 
-# Database
-*.db
-*.sqlite
-*.sqlite3
-
-# Models
-*.pkl
-*.joblib
-models/
-
-# Temporary
-tmp/
-temp/
+# Temporary files
 *.tmp
+*.temp
+
+# Documentation files that can be regenerated
+*.md
+
+# Ignore all markdown files except key ones
+*.md
+!README.md
+!LICENSE
+
+# Ignore batch files
+*.bat
