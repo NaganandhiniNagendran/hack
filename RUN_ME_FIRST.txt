@@ -1,0 +1,76 @@
+========================================
+IntelliPredict - EASY SETUP GUIDE
+========================================
+
+Follow these steps EXACTLY:
+
+STEP 1: Install Backend Dependencies
+------------------------------------
+1. Open PowerShell
+2. Copy and paste this command:
+
+cd C:\Users\NagaNandhini\OneDrive\Desktop\hackthon\backend
+python -m venv venv
+.\venv\Scripts\activate
+pip install flask flask-cors numpy pandas scikit-learn joblib python-dotenv
+
+3. Wait for installation to complete
+
+
+STEP 2: Start the Backend Server
+------------------------------------
+1. In the same PowerShell window, run:
+
+python app.py
+
+2. You should see:
+   "API Server starting on http://localhost:5000"
+
+3. KEEP THIS WINDOW OPEN!
+
+
+STEP 3: Start the Frontend (New Window)
+------------------------------------
+1. Open a NEW PowerShell window
+2. Copy and paste:
+
+cd C:\Users\NagaNandhini\OneDrive\Desktop\hackthon\frontend
+npm run dev
+
+3. You should see:
+   "Local: http://localhost:5173/"
+
+4. KEEP THIS WINDOW OPEN TOO!
+
+
+STEP 4: Open in Browser
+------------------------------------
+1. Open your web browser
+2. Go to: http://localhost:5173
+
+
+========================================
+TROUBLESHOOTING
+========================================
+
+Problem: "python is not recognized"
+Solution: Install Python from https://www.python.org/downloads/
+
+Problem: "npm is not recognized"  
+Solution: Install Node.js from https://nodejs.org/
+
+Problem: Port already in use
+Solution: Close other applications using ports 5000 or 5173
+
+Problem: Backend won't start
+Solution: Make sure you're in the backend folder and venv is activated
+
+========================================
+QUICK VISUAL DEMO
+========================================
+
+If you just want to see the banner:
+1. Open "banner.html" in any web browser
+2. That's it! You'll see the futuristic design
+
+========================================

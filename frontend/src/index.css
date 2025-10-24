@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-navy-900 via-blue-900 to-navy-950;
+    @apply text-white font-sans antialiased;
+  }
+}
+
+@layer components {
+  .card-glow {
+    @apply bg-gradient-to-br from-navy-900/80 to-blue-900/40;
+    @apply backdrop-blur-xl border border-cyan-400/20;
+    @apply rounded-xl shadow-2xl;
+    transition: all 0.3s ease;
+  }
+  
+  .card-glow:hover {
+    @apply border-cyan-400/40 shadow-cyan-400/20;
+    transform: translateY(-2px);
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-cyan-400 to-blue-500;
+    @apply text-white font-semibold px-6 py-3 rounded-lg;
+    @apply hover:shadow-lg hover:shadow-cyan-400/50;
+    @apply transition-all duration-300;
+    @apply active:scale-95;
+  }
+  
+  .text-glow {
+    text-shadow: 0 0 10px rgba(0, 217, 255, 0.5);
+  }
+  
+  .circuit-line {
+    stroke: #00D9FF;
+    stroke-width: 2;
+    opacity: 0.3;
+    animation: circuit-flow 3s linear infinite;
+  }
+  
+  @keyframes circuit-flow {
+    0% {
+      stroke-dashoffset: 100;
+    }
+    100% {
+      stroke-dashoffset: 0;
+    }
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A1628;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00D9FF;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00FFF0;
+}
